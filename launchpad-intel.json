@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:24:22Z",
+  "updatedAt": "2026-11-30T11:37:38Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -6023,6 +6023,23 @@
       "lastConfirmed": "2026-11-30"
     },
     {
+      "name": "cortexcredit.xyz",
+      "status": "LIVE",
+      "chain": "HyperEVM",
+      "firstSeen": "2026-11-30",
+      "confidence": 73,
+      "description": "The economic layer for AI inference, built for Elysium.",
+      "website": "https://cortexcredit.xyz/",
+      "x": "https://x.com/CortexEylsium",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/elysium/0xc270e32b497e35852109f8ea89bc98df5dbb0b6f",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-11-30"
+    },
+    {
       "name": "covena.fun",
       "status": "LIVE",
       "chain": "Solana",
@@ -7938,6 +7955,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/robinhood/0xd65e8a7743735cd9b61f281906d36384e155c29e",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-11-30"
+    },
+    {
+      "name": "hodlrs.fun",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-11-30",
+      "confidence": 73,
+      "description": "swipe. match. hodl. no more one-night pumps.",
+      "website": "https://hodlrs.fun/",
+      "x": "https://x.com/Hodlrs",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/h7zkwjp4axt1pztykgkauk24jxjtwjqwvk4kbgydpump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -20886,6 +20920,23 @@
       "lastConfirmed": "2026-11-30"
     },
     {
+      "name": "cortexcredit.xyz",
+      "status": "LIVE",
+      "chain": "HyperEVM",
+      "firstSeen": "2026-11-30",
+      "confidence": 73,
+      "description": "The economic layer for AI inference, built for Elysium.",
+      "website": "https://cortexcredit.xyz/",
+      "x": "https://x.com/CortexEylsium",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/elysium/0xc270e32b497e35852109f8ea89bc98df5dbb0b6f",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-11-30"
+    },
+    {
       "name": "covena.fun",
       "status": "LIVE",
       "chain": "Solana",
@@ -22801,6 +22852,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/robinhood/0xd65e8a7743735cd9b61f281906d36384e155c29e",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-11-30"
+    },
+    {
+      "name": "hodlrs.fun",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-11-30",
+      "confidence": 73,
+      "description": "swipe. match. hodl. no more one-night pumps.",
+      "website": "https://hodlrs.fun/",
+      "x": "https://x.com/Hodlrs",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/h7zkwjp4axt1pztykgkauk24jxjtwjqwvk4kbgydpump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
