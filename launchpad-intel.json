@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:48:25Z",
+  "updatedAt": "2026-12-05T10:43:37Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -11531,6 +11531,23 @@
       "lastConfirmed": "2026-12-05"
     },
     {
+      "name": "qscribe.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-05",
+      "confidence": 73,
+      "description": "Launch a coin, Quantum inscribe it on BTC.",
+      "website": "https://qscribe.fun/",
+      "x": "https://x.com/Qscribefun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/cjfpkuutxoufyryqzasmumqwwqmtnv8mgatxuy9dpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-05"
+    },
+    {
       "name": "Qtmtrade",
       "status": "LIVE",
       "chain": "Solana",
@@ -14693,6 +14710,23 @@
       "lastConfirmed": "2026-12-05"
     },
     {
+      "name": "zerokel.fun",
+      "status": "LIVE",
+      "chain": "elysium",
+      "firstSeen": "2026-12-05",
+      "confidence": 73,
+      "description": "Zerokel ($ZKEL), the quantum freezer on Elysium. Launch coins with a post quantum signature, rent GPUs by the minute, hold the Quantum Index.",
+      "website": "https://zerokel.fun/",
+      "x": "https://x.com/Zerokelfun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/elysium/0xa98e2b6fd4c5fd588e6319402d2e027f9a50691f",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-05"
+    },
+    {
       "name": "zkos.fun",
       "status": "LIVE",
       "chain": "Robinhood Chain",
@@ -14942,6 +14976,23 @@
       "discord": "",
       "github": "https://github.com/outbidfun/outbidfun-contracts",
       "source": "https://github.com/outbidfun/outbidfun-contracts",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "GitHub + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-05"
+    },
+    {
+      "name": "qwoop.fun",
+      "status": "COMING SOON",
+      "chain": "",
+      "firstSeen": "2026-12-05",
+      "confidence": 67,
+      "description": "The launchpad Algorand deserves. Fair launches, immutable contracts, liquidity locked forever.",
+      "website": "https://qwoop.fun",
+      "x": "https://x.com/qwoopfun",
+      "discord": "",
+      "github": "https://github.com/qwoopfun/qwoop",
+      "source": "https://github.com/qwoopfun/qwoop",
       "radarTier": "WATCHLIST",
       "detectedBy": "GitHub + Website",
       "scannerVersion": 5,
@@ -26615,6 +26666,23 @@
       "lastConfirmed": "2026-12-05"
     },
     {
+      "name": "qscribe.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-05",
+      "confidence": 73,
+      "description": "Launch a coin, Quantum inscribe it on BTC.",
+      "website": "https://qscribe.fun/",
+      "x": "https://x.com/Qscribefun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/cjfpkuutxoufyryqzasmumqwwqmtnv8mgatxuy9dpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-05"
+    },
+    {
       "name": "Qtmtrade",
       "status": "LIVE",
       "chain": "Solana",
@@ -29777,6 +29845,23 @@
       "lastConfirmed": "2026-12-05"
     },
     {
+      "name": "zerokel.fun",
+      "status": "LIVE",
+      "chain": "elysium",
+      "firstSeen": "2026-12-05",
+      "confidence": 73,
+      "description": "Zerokel ($ZKEL), the quantum freezer on Elysium. Launch coins with a post quantum signature, rent GPUs by the minute, hold the Quantum Index.",
+      "website": "https://zerokel.fun/",
+      "x": "https://x.com/Zerokelfun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/elysium/0xa98e2b6fd4c5fd588e6319402d2e027f9a50691f",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-05"
+    },
+    {
       "name": "zkos.fun",
       "status": "LIVE",
       "chain": "Robinhood Chain",
@@ -30026,6 +30111,23 @@
       "discord": "",
       "github": "https://github.com/outbidfun/outbidfun-contracts",
       "source": "https://github.com/outbidfun/outbidfun-contracts",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "GitHub + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-05"
+    },
+    {
+      "name": "qwoop.fun",
+      "status": "COMING SOON",
+      "chain": "",
+      "firstSeen": "2026-12-05",
+      "confidence": 67,
+      "description": "The launchpad Algorand deserves. Fair launches, immutable contracts, liquidity locked forever.",
+      "website": "https://qwoop.fun",
+      "x": "https://x.com/qwoopfun",
+      "discord": "",
+      "github": "https://github.com/qwoopfun/qwoop",
+      "source": "https://github.com/qwoopfun/qwoop",
       "radarTier": "WATCHLIST",
       "detectedBy": "GitHub + Website",
       "scannerVersion": 5,
