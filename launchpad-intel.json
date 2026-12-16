@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:27:50Z",
+  "updatedAt": "2026-12-16T21:45:26Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -11667,6 +11667,23 @@
       "lastConfirmed": "2026-12-16"
     },
     {
+      "name": "pouch.trade",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-16",
+      "confidence": 73,
+      "description": "Rewarding believers.",
+      "website": "https://pouch.trade/",
+      "x": "https://x.com/pouchtrade",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/gvodbqs6pggc8culyggz2whvwcjzhdq22bguh2hlxkax",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-16"
+    },
+    {
       "name": "Powder",
       "status": "RUMOR",
       "chain": "Ethereum",
@@ -14704,6 +14721,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/5bed1uc3rz2eha5fqgenvupgrnrk8khkxlxqnxynpytx",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-16"
+    },
+    {
+      "name": "usestonx.xyz",
+      "status": "LIVE",
+      "chain": "solana",
+      "firstSeen": "2026-12-16",
+      "confidence": 73,
+      "description": "usestonx.xyz new on-chain candidate.",
+      "website": "https://usestonx.xyz",
+      "x": "https://x.com/UseStonx",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/eg1voudottnyz3b12wamzbimij5ynvtzucmzrwtaxuwj",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -27431,6 +27465,23 @@
       "lastConfirmed": "2026-12-16"
     },
     {
+      "name": "pouch.trade",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-16",
+      "confidence": 73,
+      "description": "Rewarding believers.",
+      "website": "https://pouch.trade/",
+      "x": "https://x.com/pouchtrade",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/gvodbqs6pggc8culyggz2whvwcjzhdq22bguh2hlxkax",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-16"
+    },
+    {
       "name": "Powder",
       "status": "RUMOR",
       "chain": "Ethereum",
@@ -30468,6 +30519,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/5bed1uc3rz2eha5fqgenvupgrnrk8khkxlxqnxynpytx",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-16"
+    },
+    {
+      "name": "usestonx.xyz",
+      "status": "LIVE",
+      "chain": "solana",
+      "firstSeen": "2026-12-16",
+      "confidence": 73,
+      "description": "usestonx.xyz new on-chain candidate.",
+      "website": "https://usestonx.xyz",
+      "x": "https://x.com/UseStonx",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/eg1voudottnyz3b12wamzbimij5ynvtzucmzrwtaxuwj",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
