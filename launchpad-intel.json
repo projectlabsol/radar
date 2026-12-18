@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:54:34Z",
+  "updatedAt": "2026-12-18T18:56:30Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -9780,6 +9780,23 @@
       "lastConfirmed": "2026-12-18"
     },
     {
+      "name": "loooooooong.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-18",
+      "confidence": 73,
+      "description": "loooooooong.fun new on-chain candidate.",
+      "website": "https://loooooooong.fun",
+      "x": "https://x.com/LooooongFun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/aw2vpm8lnmgnxcob5xjzxrgigswnrs3btnp2hsjj1ong",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-18"
+    },
+    {
       "name": "Looprooms",
       "status": "RUMOR",
       "chain": "solana",
@@ -9808,6 +9825,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/f5p3jfylpxambwtaxt5wnp8bhcjbzq6w5wrsy6aapump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-18"
+    },
+    {
+      "name": "Lyxai",
+      "status": "RUMOR",
+      "chain": "Solana",
+      "firstSeen": "2026-12-18",
+      "confidence": 73,
+      "description": "An AI model engraved on Solana, running on your own device. Nothing sent, nothing kept",
+      "website": "https://lyxai.chat",
+      "x": "https://x.com/asklyx",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/azbkaugliwrct5obp8gemjlkjagywckdz69rya1qpump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -25697,6 +25731,23 @@
       "lastConfirmed": "2026-12-18"
     },
     {
+      "name": "loooooooong.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-18",
+      "confidence": 73,
+      "description": "loooooooong.fun new on-chain candidate.",
+      "website": "https://loooooooong.fun",
+      "x": "https://x.com/LooooongFun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/aw2vpm8lnmgnxcob5xjzxrgigswnrs3btnp2hsjj1ong",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-18"
+    },
+    {
       "name": "Looprooms",
       "status": "RUMOR",
       "chain": "solana",
@@ -25725,6 +25776,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/f5p3jfylpxambwtaxt5wnp8bhcjbzq6w5wrsy6aapump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-18"
+    },
+    {
+      "name": "Lyxai",
+      "status": "RUMOR",
+      "chain": "Solana",
+      "firstSeen": "2026-12-18",
+      "confidence": 73,
+      "description": "An AI model engraved on Solana, running on your own device. Nothing sent, nothing kept",
+      "website": "https://lyxai.chat",
+      "x": "https://x.com/asklyx",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/azbkaugliwrct5obp8gemjlkjagywckdz69rya1qpump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
