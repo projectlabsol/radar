@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:57:20Z",
+  "updatedAt": "2026-12-19T14:13:02Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -8386,6 +8386,23 @@
       "lastConfirmed": "2026-12-19"
     },
     {
+      "name": "hihomepage.fun",
+      "status": "RUMOR",
+      "chain": "Base, Tron",
+      "firstSeen": "2026-12-19",
+      "confidence": 73,
+      "description": "robot body, human brain.",
+      "website": "https://www.hihomepage.fun/",
+      "x": "https://x.com/HI_0001_",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/base/0xb200000000000000000000d3838f16d623c38e06",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-19"
+    },
+    {
       "name": "Hips",
       "status": "LIVE",
       "chain": "elysium",
@@ -12341,6 +12358,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/3usy1zyqiacjfvbu1ddjekhfryjhffypmcxx8ptqpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-19"
+    },
+    {
+      "name": "Rentr",
+      "status": "LIVE",
+      "chain": "solana",
+      "firstSeen": "2026-12-19",
+      "confidence": 73,
+      "description": "Rent your X account and earn on autopilot. Connect once, let Rentr handle the rest.",
+      "website": "https://rentr.network/",
+      "x": "https://x.com/rentrnetwork",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/cubs37ketqz5ypi8ojbxbg9v3rex2rvxlyyu6as7gmhn",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -24405,6 +24439,23 @@
       "lastConfirmed": "2026-12-19"
     },
     {
+      "name": "hihomepage.fun",
+      "status": "RUMOR",
+      "chain": "Base, Tron",
+      "firstSeen": "2026-12-19",
+      "confidence": 73,
+      "description": "robot body, human brain.",
+      "website": "https://www.hihomepage.fun/",
+      "x": "https://x.com/HI_0001_",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/base/0xb200000000000000000000d3838f16d623c38e06",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-19"
+    },
+    {
       "name": "Hips",
       "status": "LIVE",
       "chain": "elysium",
@@ -28360,6 +28411,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/3usy1zyqiacjfvbu1ddjekhfryjhffypmcxx8ptqpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-19"
+    },
+    {
+      "name": "Rentr",
+      "status": "LIVE",
+      "chain": "solana",
+      "firstSeen": "2026-12-19",
+      "confidence": 73,
+      "description": "Rent your X account and earn on autopilot. Connect once, let Rentr handle the rest.",
+      "website": "https://rentr.network/",
+      "x": "https://x.com/rentrnetwork",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/cubs37ketqz5ypi8ojbxbg9v3rex2rvxlyyu6as7gmhn",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
