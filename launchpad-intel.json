@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:59:21Z",
+  "updatedAt": "2026-12-20T06:21:57Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -12687,6 +12687,23 @@
       "lastConfirmed": "2026-12-20"
     },
     {
+      "name": "runeroute.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-20",
+      "confidence": 73,
+      "description": "runeroute.fun new on-chain candidate.",
+      "website": "https://runeroute.fun/",
+      "x": "https://x.com/",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/efsrqo8rrqcihe7rij6q4wxrznd6tgudetwbh9kppump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-20"
+    },
+    {
       "name": "runeshare.fun",
       "status": "LIVE",
       "chain": "Solana",
@@ -15299,6 +15316,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/fvetxytgk6uxgkvcheth3ocvdqbqfgldupf8rzcnpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-20"
+    },
+    {
+      "name": "Vivariumllm",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-12-20",
+      "confidence": 73,
+      "description": "launch coins that come to life",
+      "website": "https://vivariumllm.com/",
+      "x": "https://x.com/vivariumllm",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/4kubi5kcywtfbjrpnzk1kgiygply86ejktuafwz9pump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -28808,6 +28842,23 @@
       "lastConfirmed": "2026-12-20"
     },
     {
+      "name": "runeroute.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-20",
+      "confidence": 73,
+      "description": "runeroute.fun new on-chain candidate.",
+      "website": "https://runeroute.fun/",
+      "x": "https://x.com/",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/efsrqo8rrqcihe7rij6q4wxrznd6tgudetwbh9kppump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-20"
+    },
+    {
       "name": "runeshare.fun",
       "status": "LIVE",
       "chain": "Solana",
@@ -31420,6 +31471,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/fvetxytgk6uxgkvcheth3ocvdqbqfgldupf8rzcnpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-20"
+    },
+    {
+      "name": "Vivariumllm",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-12-20",
+      "confidence": 73,
+      "description": "launch coins that come to life",
+      "website": "https://vivariumllm.com/",
+      "x": "https://x.com/vivariumllm",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/4kubi5kcywtfbjrpnzk1kgiygply86ejktuafwz9pump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
