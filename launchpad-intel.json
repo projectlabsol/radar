@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:17:02Z",
+  "updatedAt": "2026-12-24T10:40:35Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -5547,6 +5547,23 @@
       "lastConfirmed": "2026-12-24"
     },
     {
+      "name": "bloodkin.xyz",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-24",
+      "confidence": 73,
+      "description": "A Solana launchpad built by @blood_lang",
+      "website": "https://bloodkin.xyz/",
+      "x": "https://x.com/bloodkindotxyz",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/47swa8bpqbtokruqnny3innert3pvmcybg8xuy1vpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-24"
+    },
+    {
       "name": "Blotprotocol",
       "status": "LIVE",
       "chain": "ink",
@@ -9077,6 +9094,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/ink/0xbdd45b0a4b2bc585e43306a70d2e2bcc840da890",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-24"
+    },
+    {
+      "name": "Inkubator",
+      "status": "RUMOR",
+      "chain": "ink",
+      "firstSeen": "2026-12-24",
+      "confidence": 73,
+      "description": "one stop shop to inkubate both your Coins and NFT's on Ink chain! Custom launch modes and distribution models!",
+      "website": "https://www.inkubator.tech/",
+      "x": "https://x.com/inkpilot_\\",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/ink/0x1828aabc4fa83f1c0119026af9abf1517303d333",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -22110,6 +22144,23 @@
       "lastConfirmed": "2026-12-24"
     },
     {
+      "name": "bloodkin.xyz",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-24",
+      "confidence": 73,
+      "description": "A Solana launchpad built by @blood_lang",
+      "website": "https://bloodkin.xyz/",
+      "x": "https://x.com/bloodkindotxyz",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/47swa8bpqbtokruqnny3innert3pvmcybg8xuy1vpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-24"
+    },
+    {
       "name": "Blotprotocol",
       "status": "LIVE",
       "chain": "ink",
@@ -25640,6 +25691,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/ink/0xbdd45b0a4b2bc585e43306a70d2e2bcc840da890",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-24"
+    },
+    {
+      "name": "Inkubator",
+      "status": "RUMOR",
+      "chain": "ink",
+      "firstSeen": "2026-12-24",
+      "confidence": 73,
+      "description": "one stop shop to inkubate both your Coins and NFT's on Ink chain! Custom launch modes and distribution models!",
+      "website": "https://www.inkubator.tech/",
+      "x": "https://x.com/inkpilot_\\",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/ink/0x1828aabc4fa83f1c0119026af9abf1517303d333",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
