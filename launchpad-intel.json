@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:09:00Z",
+  "updatedAt": "2026-12-25T10:36:26Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -10919,6 +10919,23 @@
       "lastConfirmed": "2026-12-25"
     },
     {
+      "name": "neuronball.fun",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "the first fully autonomous snowball engine with a brain.",
+      "website": "https://neuronball.fun/",
+      "x": "https://x.com/neuronballfun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/4kvxzhcbcjrnab5kb66e9g7qwjgjpga1pp5p6xkspump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
       "name": "Nexusbuilt",
       "status": "LIVE",
       "chain": "Tron",
@@ -14823,6 +14840,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/2glnaqn8y73qc62gmmx6wtjqjfnbve7vgzuj37wjpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
+      "name": "Ultronsol",
+      "status": "RUMOR",
+      "chain": "Solana, Tron",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "Ultronsol new on-chain candidate.",
+      "website": "https://ultronsol.online",
+      "x": "https://x.com/UltronMeme",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/alxj4byua19qwpsdamekep1dr7tppxwytetoou8gpump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -27601,6 +27635,23 @@
       "lastConfirmed": "2026-12-25"
     },
     {
+      "name": "neuronball.fun",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "the first fully autonomous snowball engine with a brain.",
+      "website": "https://neuronball.fun/",
+      "x": "https://x.com/neuronballfun",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/4kvxzhcbcjrnab5kb66e9g7qwjgjpga1pp5p6xkspump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
       "name": "Nexusbuilt",
       "status": "LIVE",
       "chain": "Tron",
@@ -31505,6 +31556,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/2glnaqn8y73qc62gmmx6wtjqjfnbve7vgzuj37wjpump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
+      "name": "Ultronsol",
+      "status": "RUMOR",
+      "chain": "Solana, Tron",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "Ultronsol new on-chain candidate.",
+      "website": "https://ultronsol.online",
+      "x": "https://x.com/UltronMeme",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/alxj4byua19qwpsdamekep1dr7tppxwytetoou8gpump",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
