@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:47:34Z",
+  "updatedAt": "2026-12-25T22:57:29Z",
   "scannerVersion": 5,
   "verified": [
     {
@@ -8216,6 +8216,23 @@
       "lastConfirmed": "2026-12-25"
     },
     {
+      "name": "getzpaid.fun",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "Launch a coin, pay in zCash, funded by ZEC.",
+      "website": "https://www.getzpaid.fun/",
+      "x": "https://x.com/usezpaid",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/5jmqsp5sufnwga3ynq8h8w5zpkda3tysjntgjw9pump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
       "name": "Ghouse",
       "status": "RUMOR",
       "chain": "Solana",
@@ -9270,6 +9287,23 @@
       "lastConfirmed": "2026-12-25"
     },
     {
+      "name": "jelltchy.xyz",
+      "status": "RUMOR",
+      "chain": "Solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "Etch your Jelly Coin as a Bitcoin Rune. Bridge your Runes 1:1 from Bitcoin to Solana.",
+      "website": "https://jelltchy.xyz/",
+      "x": "https://x.com/jelltchy",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/dubughvsuoxaxn4kd46ttw7jkahchtvjfpfbzwvrsk53",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
       "name": "jevball.xyz",
       "status": "LIVE",
       "chain": "BNB Chain",
@@ -9672,6 +9706,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/gjj5evbnhpz69kdbejq67mc6cypkmczeyfq8b7yipump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
+      "name": "launchgenesis.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "launchgenesis.fun new on-chain candidate.",
+      "website": "https://launchgenesis.fun",
+      "x": "https://x.com/LaunchGenesis",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/hfm7vtd3u9c1vxtj9ngtpjmmsojqmbbqhrux5dkfpvde",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
@@ -24949,6 +25000,23 @@
       "lastConfirmed": "2026-12-25"
     },
     {
+      "name": "getzpaid.fun",
+      "status": "RUMOR",
+      "chain": "solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "Launch a coin, pay in zCash, funded by ZEC.",
+      "website": "https://www.getzpaid.fun/",
+      "x": "https://x.com/usezpaid",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/5jmqsp5sufnwga3ynq8h8w5zpkda3tysjntgjw9pump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
       "name": "Ghouse",
       "status": "RUMOR",
       "chain": "Solana",
@@ -26003,6 +26071,23 @@
       "lastConfirmed": "2026-12-25"
     },
     {
+      "name": "jelltchy.xyz",
+      "status": "RUMOR",
+      "chain": "Solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "Etch your Jelly Coin as a Bitcoin Rune. Bridge your Runes 1:1 from Bitcoin to Solana.",
+      "website": "https://jelltchy.xyz/",
+      "x": "https://x.com/jelltchy",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/dubughvsuoxaxn4kd46ttw7jkahchtvjfpfbzwvrsk53",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
       "name": "jevball.xyz",
       "status": "LIVE",
       "chain": "BNB Chain",
@@ -26405,6 +26490,23 @@
       "discord": "",
       "github": "",
       "source": "https://dexscreener.com/solana/gjj5evbnhpz69kdbejq67mc6cypkmczeyfq8b7yipump",
+      "radarTier": "WATCHLIST",
+      "detectedBy": "DEX Screener + Website",
+      "scannerVersion": 5,
+      "lastConfirmed": "2026-12-25"
+    },
+    {
+      "name": "launchgenesis.fun",
+      "status": "LIVE",
+      "chain": "Solana",
+      "firstSeen": "2026-12-25",
+      "confidence": 73,
+      "description": "launchgenesis.fun new on-chain candidate.",
+      "website": "https://launchgenesis.fun",
+      "x": "https://x.com/LaunchGenesis",
+      "discord": "",
+      "github": "",
+      "source": "https://dexscreener.com/solana/hfm7vtd3u9c1vxtj9ngtpjmmsojqmbbqhrux5dkfpvde",
       "radarTier": "WATCHLIST",
       "detectedBy": "DEX Screener + Website",
       "scannerVersion": 5,
